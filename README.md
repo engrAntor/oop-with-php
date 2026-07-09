@@ -1,31 +1,45 @@
-# OOP with PHP
+# PHP Object-Oriented Design Patterns & Algorithms
 
-This repository contains practical examples of basic Object-Oriented Programming (OOP) implementations using PHP. These examples demonstrate fundamental OOP concepts such as inheritance, interfaces, encapsulation, and polymorphism, as well as a common algorithmic problem.
+A curated collection of PHP implementations demonstrating core Object-Oriented Programming (OOP) principles and algorithmic problem-solving. This repository serves as a practical reference for designing scalable, maintainable, and robust PHP applications using modern software design methodologies.
 
-## Overview of Concepts
+## 🚀 Features
 
-### `0_Parentheses.php`
-- **Topic:** Algorithmic Problem Solving (Stack Data Structure)
-- **Description:** A class `ParenthesesValidator` with a method `isValid()` that takes a string containing just the characters `(`, `)`, `{`, `}`, `[` and `]`, and determines if the input string is valid.
+- **Algorithmic Validation**: Efficient stack-based parsing algorithm for sequential data validation.
+- **Architectural Patterns**: Practical implementations of Inheritance, Abstraction, and Polymorphism.
+- **Data Integrity**: Demonstration of strict encapsulation techniques for state protection.
+- **Contract-Driven Design**: Interface implementations ensuring consistent API behavior across discrete components.
 
-### `1_Inheritance.php`
-- **Topic:** Inheritance and Abstraction
-- **Description:** Demonstrates inheritance by defining an abstract class `Shape` and derived classes `Circle` and `Rectangle` that calculate their respective areas.
+## 📂 Core Implementations
 
-### `2_Interface.php`
-- **Topic:** Interfaces
-- **Description:** Illustrates the use of interfaces in PHP by defining a common contract for different classes, ensuring they implement specific methods.
+### Algorithmic Processing (`0_Parentheses.php`)
+Implements a robust validation engine (`ParenthesesValidator`) to evaluate the structural integrity of bracket pairs (`()`, `{}`, `[]`) within strings. Utilizes a Last-In-First-Out (LIFO) stack mechanism to ensure optimal time complexity ($O(n)$) for sequence verification.
 
-### `3_Encapsulation.php`
-- **Topic:** Encapsulation
-- **Description:** Focuses on encapsulation by using access modifiers (`private`, `protected`, `public`) to restrict access to properties and methods, providing getter and setter methods.
+### Abstraction & Inheritance (`1_Inheritance.php`)
+Showcases structural hierarchy by defining an abstract `Shape` entity, inherited by concrete components (`Circle`, `Rectangle`). Demonstrates how common behavioral signatures are defined centrally while specialized execution logic is delegated to child classes.
 
-### `4_Polymorphism.php`
-- **Topic:** Polymorphism
-- **Description:** Showcases polymorphism where different objects can be treated as instances of the same class through a common interface or base class, allowing methods to have different behaviors.
+### Contract-Based Architecture (`2_Interface.php`)
+Highlights the enforcement of architectural contracts via PHP Interfaces. Ensures decoupled components adhere to a guaranteed set of method signatures, promoting interoperability and highly scalable codebase design.
 
-## How to Run
-To run any of the scripts, use the PHP CLI:
+### Encapsulation & Access Control (`3_Encapsulation.php`)
+Focuses on state protection through rigorous encapsulation. Demonstrates the strategic use of `private`, `protected`, and `public` visibility markers, exposing controlled data mutability exclusively through well-defined getter and setter accessors.
+
+### Polymorphic Behavior (`4_Polymorphism.php`)
+Illustrates dynamic method binding and polymorphic execution. Demonstrates how discrete object instances can seamlessly interchange under a unified interface or base class, executing highly specialized logic dynamically.
+
+## 🛠️ Technology Stack
+- **Language**: PHP 7.x / 8.x
+- **Paradigm**: Object-Oriented Programming (OOP)
+- **Execution Environment**: PHP CLI
+
+## ⚙️ Quick Start
+
+Clone the repository and execute the individual PHP modules directly via the command-line interface:
+
 ```bash
+# Clone the repository
+git clone https://github.com/engrAntor/oop-with-php.git
+cd oop-with-php
+
+# Execute an implementation module
 php 0_Parentheses.php
 ```
