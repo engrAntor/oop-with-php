@@ -1,8 +1,8 @@
-# OOP with PHP Assessment
+# OOP with PHP
 
-This repository contains solutions to several basic Object-Oriented Programming (OOP) tasks using PHP. These exercises demonstrate fundamental OOP concepts such as inheritance, interfaces, encapsulation, and polymorphism, as well as a common algorithmic problem.
+This repository contains practical examples of basic Object-Oriented Programming (OOP) implementations using PHP. These examples demonstrate fundamental OOP concepts such as inheritance, interfaces, encapsulation, and polymorphism, as well as a common algorithmic problem.
 
-## Overview of Tasks
+## Overview of Concepts
 
 ### `0_Parentheses.php`
 - **Topic:** Algorithmic Problem Solving (Stack Data Structure)
